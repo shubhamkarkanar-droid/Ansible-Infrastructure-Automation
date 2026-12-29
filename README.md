@@ -32,7 +32,7 @@ ansible-lab/
 ├── inventory.ini          # hosts and groups
 ├── site.yml               # builds web and database servers
 ├── cleanup.yml            # tears down what site.yml configured
-├── mkdir.yml              # small demo: creates /shubhuu on all nodes
+├── mkdir.yml              # small demo: creates /directory on all nodes
 └── group_vars/
     └── db/
         └── vault.yml      # encrypted with Ansible Vault (db_password)
